@@ -51,8 +51,8 @@ Alongside security operations, I build practical tools that turn operational nee
 <tr>
 <td width="50%" valign="top">
  
-### [🚆 YatraTrackr](https://github.com/deepakray184/YatraTrackr)
-Android and Node.js prototype for railway staff: PNR-based passenger snapshots and cleanliness reviews with signature capture. Uses mock data without provider credentials.
+### [🚆 AI-Sentinel-Incident-Investigation]([https://github.com/deepakray184/YatraTrackr](https://github.com/deepakray184/AI-Sentinel-Incident-Investigation))
+This is AI Sentinel Incident Triage Agent.
  
 `Node.js` `Android` `REST API`
  
